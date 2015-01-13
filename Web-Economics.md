@@ -2,6 +2,7 @@
 1. [Game Theory](#game-theory)
 2. [Dominant Strategy](#dominant-strategy)
 3. [Nash Equilibrium](#nash-equilibrium)
+
 #Notes#
 ###Game Theory###
 1. Definition: Game Theory model situation in which multiple participants interact or affect each other's outcomes.
