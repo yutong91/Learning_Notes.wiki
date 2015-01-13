@@ -1,5 +1,5 @@
 Content
-1. [[Game Theory|game-theory]]
+1. [Game Theory](#game-theory)
 
 
 ###Game Theory###
