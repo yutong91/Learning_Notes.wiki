@@ -10,7 +10,9 @@
   - A set of players
   - Each player has set of options how to behave called strategies
   - For each choice of strategies, each player receives a payoff from the game.
-
+* **Formulation**:
+  - The players are indexed by i from 1 to n;
+  - Let $S_{i}$ denote the set of strategies available to player i and let si $\in$ Si denote an arbitrary member of this set
 ####Dominant Strategy####
 * **Best response**: S is a best response to T if P1(S,T) >= P1(S',T) for all other strategies S' of player 1. S strict best response when P1(S,T) > P1(S',T).
 * **Dominant Strategy**: A dominant strategy is a best response to every strategy of the other player.
