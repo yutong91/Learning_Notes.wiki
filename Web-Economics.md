@@ -1,7 +1,7 @@
 #Content#
 1. [Game Theory](#game-theory)
 
-
+#Body#
 ###Game Theory###
 1. Definition: Game Theory model situation in which multiple participants interact or affect each other's outcomes.
 
