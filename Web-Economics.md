@@ -7,9 +7,9 @@
 ###Game Theory###
 * **Definition**: Game Theory model situation in which multiple participants interact or affect each other's outcomes.
 * **Elements**: A game consists of three things:
-- A set of players
-- Each player has set of options how to behave called strategies
-- For each choice of strategies, each player receives a payoff from the game.
+  - A set of players
+  - Each player has set of options how to behave called strategies
+  - For each choice of strategies, each player receives a payoff from the game.
 
 ####Dominant Strategy####
 * **Best response**: S is a best response to T if P1(S,T) >= P1(S',T) for all other strategies S' of player 1. S strict best response when P1(S,T) > P1(S',T).
